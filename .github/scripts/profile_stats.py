@@ -27,7 +27,7 @@ def render(repos, weeks):
     stars = sum(repo["stargazers_count"] for repo in repos)
     end = date.fromisoformat(days[-1]["date"]).strftime("%d.%m.%Y")
     start = date.fromisoformat(days[0]["date"]).strftime("%d.%m.%Y")
-    svg = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="408" height="266" viewBox="0 0 500 326" font-family="Arial, Helvetica, sans-serif">
+    svg = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="416" height="274" viewBox="-5 -5 510 336" font-family="Arial, Helvetica, sans-serif">
 <title>GitHub · Публичные репозитории — {len(repos)} · Звёзды — {stars} · Вклады с {start} по {end} — {total}</title>
 <defs>
 <radialGradient id="bg" cy=".1" cx=".8" r=".9"><stop stop-color="#30255c"/><stop offset="1" stop-color="#0b0c1a"/></radialGradient>
