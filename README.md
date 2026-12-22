@@ -40,5 +40,5 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/MuzzyExtre#start-of-content" title="Вернуться наверх"><picture><source media="(max-width: 900px)" srcset="./assets/outro-mobile.svg"><img width="100%" src="./assets/outro.svg" alt="Спасибо, что заглянули! Вернуться наверх"></picture></a>
+  <a href="https://github.com/MuzzyExtre#start-of-content" title="Вернуться наверх"><picture><source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./assets/outro-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/outro-still.svg"><source media="(max-width: 900px)" srcset="./assets/outro-mobile.svg"><img width="100%" src="./assets/outro.svg" alt="Спасибо, что заглянули! Вернуться наверх"></picture></a>
 </p>
