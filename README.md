@@ -2,7 +2,7 @@
 
 ## <img src="./assets/about.svg" alt="" width="21"> &nbsp;Обо мне
 
-Я **Pink Panther**, разработчик из Кемерова. Пишу приложения для Windows и ботов для Telegram и Discord. Ещё работаю с локальными моделями для анализа текста.
+Я **Pink Panther**, разработчик из Кемерова. Пишу приложения для Windows и ботов для Telegram и Discord. В **LessonAI** собираю видеоуроки из слайдов и сценария с автоматической озвучкой.
 
 Люблю, когда музыка меняет рабочий стол. В **Resonance Mini** можно переключить трек на Яндекс Станции, а обои **Resonance** подхватят цвета обложки и ритм трека.
 
@@ -20,9 +20,9 @@
   <a href="https://github.com/MuzzyExtre/resonance-mini"><img src="./assets/projects/resonance-mini.svg" alt="Resonance Mini — Управляй музыкой из браузера, Spotify и Яндекс Станции в одном окне."></a>
   <a href="https://github.com/MuzzyExtre/resonance-wallpaper"><img src="./assets/projects/resonance-wallpaper.svg" alt="Resonance Wallpaper — Цвета обложки и ритм трека оживают на рабочем столе Windows."></a>
   <a href="https://github.com/MuzzyExtre/discord-radio-bot"><img src="./assets/projects/discord-radio-bot.svg" alt="Discord Radio Bot — Радио и очередь треков для Discord. Бот сам восстановит связь при обрыве."></a>
-  <a href="https://github.com/MuzzyExtre/call-agent-local"><img src="./assets/projects/call-agent-local.svg" alt="Call Agent — Анализирует тон разговора по тексту и даёт советы оператору без интернета."></a>
-  <a href="https://github.com/MuzzyExtre/Telegram_BOT"><img src="./assets/projects/Telegram_BOT.svg" alt="Telegram Bot — Профиль клиента, заказы и связь с поддержкой прямо в Telegram."></a>
-  <a href="https://github.com/MuzzyExtre/Smotrim-down-to-mp3"><img src="./assets/projects/Smotrim-down-to-mp3.svg" alt="Смотрим → MP3 — Скачивает подкасты со «Смотрим» и отправляет MP3 в Telegram-канал."></a>
+  <a href="https://github.com/MuzzyExtre/LessonAI"><img src="./assets/projects/LessonAI.svg" alt="LessonAI — Собирает видеоурок из презентации и сценария. Озвучивает и сохраняет MP4."></a>
+  <a href="https://github.com/MuzzyExtre/DoVay"><img src="./assets/projects/DoVay.svg" alt="DoVay — Распознаёт кнопку на экране и сам принимает найденный матч в Dota 2."></a>
+  <a href="https://github.com/MuzzyExtre/resonance-mini#resonance-плеер"><img src="./assets/projects/resonance-player.svg" alt="Resonance Плеер — Яндекс Музыка и YouTube Music в одном плеере. «Моя волна» играет и на Станции."></a>
 </p>
 
 **Скачать** &nbsp; [Mini](https://github.com/MuzzyExtre/resonance-mini/releases/latest) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3827476266) · [Lively](https://github.com/MuzzyExtre/resonance-wallpaper/releases/latest)
