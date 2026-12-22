@@ -9,9 +9,9 @@
 **Обсудить проект со мной**
 
 <p align="center">
-  <a href="https://profi.ru/profile/SerikovSO"><picture><source media="(max-width: 900px)" srcset="./assets/contact/profi-small.svg"><img width="32%" src="./assets/contact/profi.svg" alt="Профи — открыть профиль"></picture></a>
-  <a href="https://www.avito.ru/brands/9ebc055f0b1d378a1df67e539151a194"><picture><source media="(max-width: 900px)" srcset="./assets/contact/avito-small.svg"><img width="32%" src="./assets/contact/avito.svg" alt="Авито — открыть профиль"></picture></a>
-  <a href="https://youdo.com/u12936447"><picture><source media="(max-width: 900px)" srcset="./assets/contact/youdo-small.svg"><img width="32%" src="./assets/contact/youdo.svg" alt="YouDo — открыть профиль"></picture></a>
+  <a href="https://profi.ru/profile/SerikovSO"><picture><source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/refs/heads/main/assets/contact/profi-small.svg"><img width="32%" src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/refs/heads/main/assets/contact/profi.svg" alt="Профи — открыть профиль"></picture></a>
+  <a href="https://www.avito.ru/brands/9ebc055f0b1d378a1df67e539151a194"><picture><source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/refs/heads/main/assets/contact/avito-small.svg"><img width="32%" src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/refs/heads/main/assets/contact/avito.svg" alt="Авито — открыть профиль"></picture></a>
+  <a href="https://youdo.com/u12936447"><picture><source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/refs/heads/main/assets/contact/youdo-small.svg"><img width="32%" src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/refs/heads/main/assets/contact/youdo.svg" alt="YouDo — открыть профиль"></picture></a>
 </p>
 
 ## <img src="./assets/gallery.svg" alt="" width="21"> &nbsp;Избранные проекты
@@ -30,8 +30,8 @@
 ## <img src="./assets/pulse.svg" alt="" width="21"> &nbsp;Активность и технологии
 
 <p align="center">
-  <a href="https://github.com/MuzzyExtre?tab=repositories"><img src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/output/profile-stats.svg?v=2" alt="Публичные репозитории, звёзды и недельная активность за год"></a>
-  <a href="https://github.com/MuzzyExtre?tab=repositories&amp;type=source"><img src="./assets/stack.svg?v=2" alt="Python, C#, JavaScript, Kotlin, PyTorch, aiogram, Docker, Git и PowerShell"></a>
+  <a href="https://github.com/MuzzyExtre?tab=repositories"><img src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/refs/heads/output/profile-stats.svg" alt="Публичные репозитории, звёзды и недельная активность за год"></a>
+  <a href="https://github.com/MuzzyExtre?tab=repositories&amp;type=source"><img src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/refs/heads/main/assets/stack.svg" alt="Python, C#, JavaScript, Kotlin, PyTorch, aiogram, Docker, Git и PowerShell"></a>
 </p>
 
 <picture>
