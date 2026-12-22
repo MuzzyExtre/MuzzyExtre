@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="266" viewBox="0 0 500 326" font-family="Arial, Helvetica, sans-serif">
+<title>Смотрим → MP3 — Скачивает подкасты со «Смотрим» и отправляет MP3 в Telegram-канал.</title>
+<defs>
+<linearGradient id="g" x2="1" y2=".3"><stop stop-color="#b8a2ff"/><stop offset="1" stop-color="#83e5ff"/></linearGradient>
+<linearGradient id="vinyl" x2=".95" y2=".35"><stop stop-color="#181937"/><stop offset=".45" stop-color="#615495"/><stop offset=".68" stop-color="#090b20"/><stop offset="1" stop-color="#292654"/></linearGradient>
+<radialGradient id="bg" cx=".52" cy=".35" r=".65"><stop stop-color="#383072"/><stop offset="1" stop-color="#0b0c1a"/></radialGradient>
+<clipPath id="cut"><rect width="500" height="326" rx="22"/></clipPath>
+<style>
+@keyframes lift{to{transform:translateY(-7px)}}
+@keyframes pulse{to{transform:scaleY(.5)}}
+@keyframes roll{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:no-preference){
+.float{animation:lift 2.4s ease-in-out infinite alternate}
+.bar{animation:pulse 1.1s ease-in-out infinite alternate}
+.spin{animation:roll 24s linear infinite}
+}
+</style></defs>
+<g clip-path="url(#cut)">
+<rect width="500" height="326" fill="url(#bg)"/>
+<circle cx="406" cy="146" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="248" cy="66" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="0" cy="37" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="300" cy="120" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="191" cy="81" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="139" cy="125" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="373" cy="105" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="276" cy="174" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="98" cy="144" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="358" cy="67" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="411" cy="156" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="45" cy="108" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="47" cy="92" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="412" cy="64" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="358" cy="24" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="358" cy="162" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="49" cy="11" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="462" cy="51" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="467" cy="92" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="477" cy="49" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="294" cy="165" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="456" cy="128" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="324" cy="92" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="308" cy="110" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="182" cy="150" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="45" cy="128" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="268" cy="50" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="311" cy="169" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="159" cy="184" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="194" cy="123" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="70" cy="152" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="427" cy="178" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="6" cy="48" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="8" cy="165" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="285" cy="171" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="316" cy="78" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="193" cy="135" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="148" cy="32" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="250" cy="13" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="216" cy="152" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="203" cy="24" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="125" cy="22" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="343" cy="114" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="401" cy="97" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="264" cy="109" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="155" cy="180" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="481" cy="21" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="382" cy="174" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="231" cy="124" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="401" cy="44" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="11" cy="137" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="128" cy="150" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="96" cy="65" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="231" cy="84" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="130" cy="105" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="313" cy="124" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="308" cy="121" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="245" cy="125" r="0.6" fill="#8fabe155" stroke="none"/>
+<circle cx="369" cy="96" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="156" cy="162" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="165" cy="93" r="1.3" fill="#8fabe155" stroke="none"/>
+<circle cx="83" cy="158" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="355" cy="154" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="163" cy="165" r="0.9" fill="#8fabe155" stroke="none"/>
+<circle cx="499" cy="124" r="1.3" fill="#8fabe155" stroke="none"/>
+<text x="25" y="34" font-size="15" fill="#83e5ff" font-weight="600" letter-spacing="1.7" font-family="monospace">06   /   PODCASTS</text>
+<path d="M456 37l16 -16m-14 0h14v14" fill="none" stroke="#f6f7ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(136 116)"><g class="spin">
+<circle cx="0" cy="0" r="60" fill="url(#vinyl)" stroke="#b8a2ff"/>
+<circle cx="0" cy="0" r="18" fill="none" stroke="#505484"/>
+<circle cx="0" cy="0" r="22" fill="none" stroke="#505484"/>
+<circle cx="0" cy="0" r="26" fill="none" stroke="#505484"/>
+<circle cx="0" cy="0" r="30" fill="none" stroke="#505484"/>
+<circle cx="0" cy="0" r="34" fill="none" stroke="#505484"/>
+<circle cx="0" cy="0" r="38" fill="none" stroke="#505484"/>
+<circle cx="0" cy="0" r="42" fill="none" stroke="#505484"/>
+<circle cx="0" cy="0" r="46" fill="none" stroke="#505484"/>
+<circle cx="0" cy="0" r="50" fill="none" stroke="#505484"/>
+<circle cx="0" cy="0" r="54" fill="none" stroke="#505484"/>
+<circle cx="0" cy="0" r="15" fill="url(#g)" stroke="none"/>
+<circle cx="0" cy="0" r="4" fill="#101327" stroke="none"/>
+<path d="M0 -57a57 57 0 0 1 17 4" fill="none" stroke="#83e5ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g></g>
+<rect x="158" y="76" width="197" height="82" rx="16" fill="#101327" stroke="#464879"/>
+<g transform="translate(0 104)">
+<path d="M178 0v-1.9 M178 0v1.9" fill="none" stroke="#83e5ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.87s"/>
+<path d="M183 0v-2.4 M183 0v2.4" fill="none" stroke="#83e5ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-0.01s"/>
+<path d="M188 0v-4.0 M188 0v4.0" fill="none" stroke="#83e5ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-0.11s"/>
+<path d="M193 0v-2.2 M193 0v2.2" fill="none" stroke="#83e5ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.55s"/>
+<path d="M198 0v-3.2 M198 0v3.2" fill="none" stroke="#83e5ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.44s"/>
+<path d="M203 0v-5.6 M203 0v5.6" fill="none" stroke="#83e5ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.88s"/>
+<path d="M208 0v-10.7 M208 0v10.7" fill="none" stroke="#83e5ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-0.12s"/>
+<path d="M213 0v-5.0 M213 0v5.0" fill="none" stroke="#83e5ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.89s"/>
+<path d="M218 0v-9.8 M218 0v9.8" fill="none" stroke="#83e5ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-0.84s"/>
+<path d="M223 0v-12.2 M223 0v12.2" fill="none" stroke="#83e5ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.63s"/>
+<path d="M228 0v-9.3 M228 0v9.3" fill="none" stroke="#83e5ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-0.94s"/>
+<path d="M233 0v-5.0 M233 0v5.0" fill="none" stroke="#83e5ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-0.72s"/>
+<path d="M238 0v-5.7 M238 0v5.7" fill="none" stroke="#83e5ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.25s"/>
+<path d="M243 0v-11.6 M243 0v11.6" fill="none" stroke="#83e5ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-0.29s"/>
+<path d="M248 0v-12.1 M248 0v12.1" fill="none" stroke="#83e5ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-0.19s"/>
+<path d="M253 0v-5.4 M253 0v5.4" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.29s"/>
+<path d="M258 0v-10.1 M258 0v10.1" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.80s"/>
+<path d="M263 0v-12.2 M263 0v12.2" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.40s"/>
+<path d="M268 0v-5.7 M268 0v5.7" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.67s"/>
+<path d="M273 0v-5.0 M273 0v5.0" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.24s"/>
+<path d="M278 0v-15.1 M278 0v15.1" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.82s"/>
+<path d="M283 0v-14.5 M283 0v14.5" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-0.90s"/>
+<path d="M288 0v-11.7 M288 0v11.7" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.58s"/>
+<path d="M293 0v-5.0 M293 0v5.0" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.89s"/>
+<path d="M298 0v-12.9 M298 0v12.9" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-0.88s"/>
+<path d="M303 0v-10.8 M303 0v10.8" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-0.89s"/>
+<path d="M308 0v-5.4 M308 0v5.4" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.42s"/>
+<path d="M313 0v-3.2 M313 0v3.2" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-1.60s"/>
+<path d="M318 0v-9.6 M318 0v9.6" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-0.57s"/>
+<path d="M323 0v-8.0 M323 0v8.0" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-0.17s"/>
+<path d="M328 0v-6.2 M328 0v6.2" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-0.56s"/>
+<path d="M333 0v-5.0 M333 0v5.0" fill="none" stroke="#b8a2ff" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" class="bar" style="animation-delay:-0.86s"/>
+</g>
+<text x="177" y="141" font-size="16" fill="#b8a2ff" font-weight="700" >EP. 042</text>
+<text x="289" y="141" font-size="16" fill="#83e5ff" font-weight="700" >MP3</text>
+<path d="M355 116h26m-8 -8 8 8 -8 8" fill="none" stroke="#83e5ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="411" cy="116" r="23" fill="url(#g)" stroke="none"/>
+<path d="M397 116l26 -10 -5 20 -10 -6 9 -9 -12 7Z" fill="#101327" stroke="#101327" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="0" y="197" width="500" height="130" rx="0" fill="#101224" stroke="none"/>
+<path d="M25 197H475" fill="none" stroke="url(#g)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="24" y="240" font-size="29" fill="#f6f7ff" font-weight="700" >Смотрим → MP3</text>
+<text x="25" y="274" font-size="20" fill="#d0d5ed" font-weight="500" >Скачивает подкасты со «Смотрим»</text>
+<text x="25" y="301" font-size="20" fill="#d0d5ed" font-weight="500" >и отправляет MP3 в Telegram-канал.</text>
+</g></svg>

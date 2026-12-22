@@ -4,31 +4,18 @@
 
 [Профи.ру](https://profi.ru/profile/SerikovSO) · [YouDo](https://youdo.com/u12936447) · [Авито](https://www.avito.ru/brands/9ebc055f0b1d378a1df67e539151a194) &nbsp; / &nbsp; Кемерово
 
-## На повторе
+## Избранные проекты
 
-### 01 &nbsp; [Resonance Mini](https://github.com/MuzzyExtre/resonance-mini)
+<p align="center">
+  <a href="https://github.com/MuzzyExtre/resonance-mini"><img src="./assets/projects/resonance-mini.svg" alt="Resonance Mini — Управляй музыкой из браузера, Spotify и Яндекс Станции в одном окне."></a>
+  <a href="https://github.com/MuzzyExtre/resonance-wallpaper"><img src="./assets/projects/resonance-wallpaper.svg" alt="Resonance Wallpaper — Цвета обложки и ритм трека оживают на рабочем столе Windows."></a>
+  <a href="https://github.com/MuzzyExtre/discord-radio-bot"><img src="./assets/projects/discord-radio-bot.svg" alt="Discord Radio Bot — Радио и очередь треков для Discord. Бот сам восстановит связь при обрыве."></a>
+  <a href="https://github.com/MuzzyExtre/call-agent-local"><img src="./assets/projects/call-agent-local.svg" alt="Call Agent — Анализирует тон разговора по тексту и даёт советы оператору без интернета."></a>
+  <a href="https://github.com/MuzzyExtre/Telegram_BOT"><img src="./assets/projects/Telegram_BOT.svg" alt="Telegram Bot — Профиль клиента, заказы и связь с поддержкой прямо в Telegram."></a>
+  <a href="https://github.com/MuzzyExtre/Smotrim-down-to-mp3"><img src="./assets/projects/Smotrim-down-to-mp3.svg" alt="Смотрим → MP3 — Скачивает подкасты со «Смотрим» и отправляет MP3 в Telegram-канал."></a>
+</p>
 
-Мини-плеер для Windows. Подхватывает музыку из Spotify и браузера, умеет управлять Яндекс Станцией. В режиме «Авто» виджет сам переключается между источниками.
-
-[Скачать для Windows ↗](https://github.com/MuzzyExtre/resonance-mini/releases/latest)
-
-### 02 &nbsp; [Resonance Wallpaper](https://github.com/MuzzyExtre/resonance-wallpaper)
-
-Живые обои для Wallpaper Engine и Lively. Обложка задаёт палитру, звук управляет движением. Можно выбрать «Аврору», «Горизонт» или «Жидкий свет».
-
-[Открыть в Steam Workshop ↗](https://steamcommunity.com/sharedfiles/filedetails/?id=3827476266) &nbsp; · &nbsp; [Скачать релиз ↗](https://github.com/MuzzyExtre/resonance-wallpaper/releases/latest)
-
-### 03 &nbsp; [Discord Radio Bot](https://github.com/MuzzyExtre/discord-radio-bot)
-
-Радио для голосового канала. Можно включить свою HLS-ссылку или собрать очередь из треков в чате. Если поток оборвётся, бот сам переподключится.
-
-## За пределами музыки
-
-| Проект | Что делает |
-| :--- | :--- |
-| [Call Agent](https://github.com/MuzzyExtre/call-agent-local) | Оценивает тональность звонков на компьютере с помощью RoBERTa и DistilBERT. Работает без интернета. |
-| [Telegram Bot](https://github.com/MuzzyExtre/Telegram_BOT) | Объединяет профиль клиента, заказы и поддержку в одном Telegram-боте на aiogram 3. |
-| [Smotrim → MP3](https://github.com/MuzzyExtre/Smotrim-down-to-mp3) | Находит выпуски подкастов на «Смотрим», скачивает MP3 и отправляет их в Telegram-канал. |
+**Установить** &nbsp; [Mini для Windows](https://github.com/MuzzyExtre/resonance-mini/releases/latest) · [Обои в Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3827476266) · [Обои для Lively](https://github.com/MuzzyExtre/resonance-wallpaper/releases/latest)
 
 **Инструменты** &nbsp; Python · JavaScript · PostgreSQL · Docker · Linux · Git
 
