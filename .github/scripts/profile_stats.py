@@ -1,5 +1,7 @@
 """Render public profile metrics using GitHub CLI and the standard library."""
 import json
+from pathlib import Path
+from panther import render as render_panther
 import subprocess
 from datetime import date
 
@@ -60,4 +62,7 @@ if __name__ == "__main__":
     public = [r for page in pages for r in page if not r["private"] and r["owner"]["login"] == USER]
     data = api("graphql", "-f", f"query={QUERY}", "-f", f"login={USER}")
     calendar = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    for suffix, still in [("", False), ("-still", True)]:
+        path = Path("dist") / f"panther-run{suffix}.svg"
+        path.write_text(render_panther(calendar["weeks"], still), encoding="utf-8")
     print(render(public, calendar["weeks"]))
