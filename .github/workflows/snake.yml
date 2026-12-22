@@ -1,4 +1,4 @@
-name: Generate Snake
+name: Profile graphics
 
 on:
   schedule:
@@ -12,12 +12,21 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
       - uses: Platane/snk@v3
         with:
           github_user_name: MuzzyExtre
           outputs: |
-            dist/github-snake.svg
+            dist/github-snake.svg?color_snake=#7956D8&color_dots=#ECEBFA,#CDE9FF,#93C5FD,#9084EA,#7250C4
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#A78BFA&color_dots=#0D1117,#1a1530,#2d2654,#93C5FD,#A78BFA
+
+      - name: Render public activity card
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/profile_stats.py > dist/profile-stats.svg
 
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
