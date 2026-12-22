@@ -28,7 +28,7 @@ def render(repos, weeks):
     end = date.fromisoformat(days[-1]["date"]).strftime("%d.%m.%Y")
     start = date.fromisoformat(days[0]["date"]).strftime("%d.%m.%Y")
     svg = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="408" height="266" viewBox="0 0 500 326" font-family="Arial, Helvetica, sans-serif">
-<title>GitHub · Репозиториизитории — {len(repos)} · Звёзды — {stars} · Вклады с {start} по {end} — {total}</title>
+<title>GitHub · Публичные репозитории — {len(repos)} · Звёзды — {stars} · Вклады с {start} по {end} — {total}</title>
 <defs>
 <radialGradient id="bg" cy=".1" cx=".8" r=".9"><stop stop-color="#30255c"/><stop offset="1" stop-color="#0b0c1a"/></radialGradient>
 <linearGradient id="meter" x1="0" x2="0" y1="1" y2="0"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#83e5ff"/></linearGradient>
