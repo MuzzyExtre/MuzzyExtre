@@ -1,10 +1,10 @@
 <img src="./assets/stereo.svg" width="100%" alt="Pink Panther — MuzzyExtre. Музыка, боты и локальный ИИ">
 
-## Обо мне
+## <img src="./assets/about.svg" alt="" width="21"> &nbsp;Обо мне
 
 Я **Pink Panther**, разработчик из Кемерова. Пишу приложения для Windows и ботов для Telegram и Discord. Ещё работаю с локальными моделями для анализа текста.
 
-Люблю, когда музыка меняет рабочий стол. В **Resonance Mini** можно переключить трек на Яндекс Станции, а **Resonance Wallpaper** подхватит цвета обложки и ритм музыки.
+Люблю, когда музыка меняет рабочий стол. В **Resonance Mini** можно переключить трек на Яндекс Станции, а обои **Resonance** подхватят цвета обложки и ритм трека.
 
 **Обсудить проект со мной**
 
@@ -14,7 +14,7 @@
   <a href="https://youdo.com/u12936447"><picture><source media="(max-width: 900px)" srcset="./assets/contact/youdo-small.svg"><img width="32%" src="./assets/contact/youdo.svg" alt="YouDo — открыть профиль"></picture></a>
 </p>
 
-## Избранные проекты
+## <img src="./assets/gallery.svg" alt="" width="21"> &nbsp;Избранные проекты
 
 <p align="center">
   <a href="https://github.com/MuzzyExtre/resonance-mini"><img src="./assets/projects/resonance-mini.svg" alt="Resonance Mini — Управляй музыкой из браузера, Spotify и Яндекс Станции в одном окне."></a>
@@ -25,13 +25,13 @@
   <a href="https://github.com/MuzzyExtre/Smotrim-down-to-mp3"><img src="./assets/projects/Smotrim-down-to-mp3.svg" alt="Смотрим → MP3 — Скачивает подкасты со «Смотрим» и отправляет MP3 в Telegram-канал."></a>
 </p>
 
-**Установить** &nbsp; [Mini для Windows](https://github.com/MuzzyExtre/resonance-mini/releases/latest) · [Обои в Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3827476266) · [Обои для Lively](https://github.com/MuzzyExtre/resonance-wallpaper/releases/latest)
+**Скачать** &nbsp; [Mini](https://github.com/MuzzyExtre/resonance-mini/releases/latest) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3827476266) · [Lively](https://github.com/MuzzyExtre/resonance-wallpaper/releases/latest)
 
-## Активность и технологии
+## <img src="./assets/pulse.svg" alt="" width="21"> &nbsp;Активность и технологии
 
 <p align="center">
-  <a href="https://github.com/MuzzyExtre?tab=repositories"><img src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/output/profile-stats.svg" alt="Публичные репозитории, звёзды и недельная активность за год"></a>
-  <a href="https://github.com/MuzzyExtre?tab=repositories&amp;type=source"><img src="./assets/stack.svg" alt="Python, C#, JavaScript, Kotlin, PyTorch, aiogram, Docker, Git и PowerShell"></a>
+  <a href="https://github.com/MuzzyExtre?tab=repositories"><img src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/output/profile-stats.svg?v=2" alt="Публичные репозитории, звёзды и недельная активность за год"></a>
+  <a href="https://github.com/MuzzyExtre?tab=repositories&amp;type=source"><img src="./assets/stack.svg?v=2" alt="Python, C#, JavaScript, Kotlin, PyTorch, aiogram, Docker, Git и PowerShell"></a>
 </p>
 
 <picture>
