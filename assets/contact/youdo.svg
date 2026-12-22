@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="92" viewBox="0 0 330 92"><title>YouDo</title><defs>
+<linearGradient id="edge" x2="1" y2=".2"><stop stop-color="#a5baff"/><stop offset="1" stop-color="#514988"/></linearGradient>
+<radialGradient id="bg" cx=".1" cy=".2" r="1"><stop stop-color="#332d65"/><stop offset="1" stop-color="#101226"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="328" height="90" rx="19" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/><g transform="translate(48 46)"><circle r="27" fill="#a5baff"/><path d="M-12 -4q12 11 24 0M-9 5q9 10 18 0" fill="none" stroke="#131635" stroke-width="4" stroke-linecap="round"/></g>
+<text x="96" y="56" fill="#f3f5ff" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700">YouDo</text>
+<path d="M282 55l18 -18m-16 0h16v16" stroke="#a5baff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>

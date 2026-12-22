@@ -1,8 +1,18 @@
 <img src="./assets/stereo.svg" width="100%" alt="Pink Panther — MuzzyExtre. Музыка, боты и локальный ИИ">
 
-Я делаю небольшие приложения, которые хочется оставить включёнными. **Resonance** подбирает цвета рабочего стола под обложку альбома, а **Mini** позволяет переключить трек прямо поверх редактора.
+## Обо мне
 
-[Профи.ру](https://profi.ru/profile/SerikovSO) · [YouDo](https://youdo.com/u12936447) · [Авито](https://www.avito.ru/brands/9ebc055f0b1d378a1df67e539151a194) &nbsp; / &nbsp; Кемерово
+Я **Pink Panther**, разработчик из Кемерова. Пишу приложения для Windows и ботов для Telegram и Discord. Ещё работаю с локальными моделями для анализа текста.
+
+Люблю, когда музыка меняет рабочий стол. В **Resonance Mini** можно переключить трек на Яндекс Станции, а **Resonance Wallpaper** подхватит цвета обложки и ритм музыки.
+
+**Обсудить проект со мной**
+
+<p align="center">
+  <a href="https://profi.ru/profile/SerikovSO"><picture><source media="(max-width: 900px)" srcset="./assets/contact/profi-small.svg"><img width="32%" src="./assets/contact/profi.svg" alt="Профи — открыть профиль"></picture></a>
+  <a href="https://www.avito.ru/brands/9ebc055f0b1d378a1df67e539151a194"><picture><source media="(max-width: 900px)" srcset="./assets/contact/avito-small.svg"><img width="32%" src="./assets/contact/avito.svg" alt="Авито — открыть профиль"></picture></a>
+  <a href="https://youdo.com/u12936447"><picture><source media="(max-width: 900px)" srcset="./assets/contact/youdo-small.svg"><img width="32%" src="./assets/contact/youdo.svg" alt="YouDo — открыть профиль"></picture></a>
+</p>
 
 ## Избранные проекты
 
