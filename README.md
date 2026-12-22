@@ -34,10 +34,9 @@
   <a href="https://github.com/MuzzyExtre?tab=repositories&amp;type=source"><img src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/refs/heads/main/assets/stack.svg" alt="Python, C#, JavaScript, Kotlin, PyTorch, aiogram, Docker, Git и PowerShell"></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/output/github-snake-dark.svg">
-  <img width="100%" alt="Змейка собирает мои вклады на GitHub" src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/output/github-snake.svg">
-</picture>
+<p align="center">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/refs/heads/output/panther-run-still.svg"><img width="100%" src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/refs/heads/output/panther-run.svg" alt="Panther Run — пантера превращает календарь публичных вкладов за год в эквалайзер. Высота столбцов зависит от числа вкладов за неделю."></picture>
+</p>
 
 <p align="center">
   <a href="https://github.com/MuzzyExtre#start-of-content" title="Вернуться наверх"><picture><source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./assets/outro-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/outro-still.svg"><source media="(max-width: 900px)" srcset="./assets/outro-mobile.svg"><img width="100%" src="./assets/outro.svg" alt="Спасибо, что заглянули! Вернуться наверх"></picture></a>
