@@ -39,7 +39,6 @@
   <img width="100%" alt="Змейка собирает мои вклады на GitHub" src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/output/github-snake.svg">
 </picture>
 
-<a href="https://github.com/MuzzyExtre#start-of-content" title="Вернуться наверх"><picture>
-  <source media="(max-width: 900px)" srcset="./assets/outro-mobile.svg">
-  <img width="100%" src="./assets/outro.svg" alt="Спасибо, что заглянули! Вернуться наверх">
-</picture></a>
+<p align="center">
+  <a href="https://github.com/MuzzyExtre#start-of-content" title="Вернуться наверх"><picture><source media="(max-width: 900px)" srcset="./assets/outro-mobile.svg"><img width="100%" src="./assets/outro.svg" alt="Спасибо, что заглянули! Вернуться наверх"></picture></a>
+</p>
