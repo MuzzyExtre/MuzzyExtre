@@ -17,7 +17,12 @@
 
 **Установить** &nbsp; [Mini для Windows](https://github.com/MuzzyExtre/resonance-mini/releases/latest) · [Обои в Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3827476266) · [Обои для Lively](https://github.com/MuzzyExtre/resonance-wallpaper/releases/latest)
 
-**Инструменты** &nbsp; Python · JavaScript · PostgreSQL · Docker · Linux · Git
+## Активность и технологии
+
+<p align="center">
+  <a href="https://github.com/MuzzyExtre?tab=repositories"><img src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/output/profile-stats.svg" alt="Публичные репозитории, звёзды и недельная активность за год"></a>
+  <a href="https://github.com/MuzzyExtre?tab=repositories&amp;type=source"><img src="./assets/stack.svg" alt="Python, C#, JavaScript, Kotlin, PyTorch, aiogram, Docker, Git и PowerShell"></a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/output/github-snake-dark.svg">
