@@ -35,7 +35,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/refs/heads/output/panther-run-still.svg"><img width="100%" src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/refs/heads/output/panther-run.svg" alt="Panther Run — эмблема пантеры с digtai.tech превращает календарь публичных вкладов за год в эквалайзер. Высота столбцов зависит от числа вкладов за неделю."></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/output/panther-run-still.svg"><img width="100%" src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/output/panther-run.svg" alt="Panther Run — эмблема пантеры с digtai.tech превращает календарь публичных вкладов за год в эквалайзер. Высота столбцов зависит от числа вкладов за неделю."></picture>
 </p>
 
 <p align="center">
