@@ -83,9 +83,11 @@
 </g><circle r="93" fill="url(#ink)"/>
 <circle r="84" fill="none" stroke="#151632" stroke-opacity=".4"/>
 <circle r="77" fill="none" stroke="#151632" stroke-dasharray="18 5 2 6"/>
-<path fill="#10132c" d="M-59 -48 Q-34 -47 -22 -34 L0 -39 22 -34 Q34 -47 59 -48 L52 -16 58 5 35 33 12 50 0 46 -12 50 -35 33 -58 5 -52 -16Z"/>
-<path fill="#97edff" d="M-43 -13 L-11 -3 -17 3 -32 0Z M43 -13 L11 -3 17 3 32 0Z M-11 19 H11 L0 29Z"/>
-<path fill="#b9a2ff" d="M-51 -40 L-31 -32 -46 -24Z M51 -40 L31 -32 46 -24Z"/>
+<circle r="71" fill="#0c0c21"/><g fill="#ff469a" transform="scale(2.2) translate(-24 -22)">
+  <path id="side" d="M24 5 15 6 3 1 1 12l4 6-1 6 10 8 2 6 8 5v-4l-6-4-1-5-8-8 9 3 4 5-6-11L8 16l-3-5 1-5 8 5 10-2z"/>
+  <use href="#side" transform="translate(48) scale(-1 1)"/>
+  <path d="m18.5 30 5.5-1 5.5 1-5.5 6zM10 19l7 2 1 2-4-.5zm28 0-7 2-1 2 4-.5z"/>
+</g>
 </g><g font-family="monospace" font-size="20" letter-spacing="3" fill="#9aeaff">
 <text x="285" y="54">MUZZYEXTRE  /  OUTRO</text></g>
 <text x="283" y="115" font-family="Arial, Helvetica, sans-serif" font-size="48" letter-spacing="-1" font-weight="700" fill="#f3f5ff">Спасибо, что <tspan fill="url(#ink)">заглянули!</tspan></text>

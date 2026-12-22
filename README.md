@@ -1,4 +1,4 @@
-<img src="./assets/stereo.svg" width="100%" alt="Pink Panther — MuzzyExtre. Музыка, боты и локальный ИИ">
+<img src="./assets/digtai-stereo.svg" width="100%" alt="Pink Panther — MuzzyExtre. Музыка, боты и локальный ИИ">
 
 ## <img src="./assets/about.svg" alt="" width="21"> &nbsp;Обо мне
 
@@ -35,9 +35,9 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/output/panther-run-still.svg"><img width="100%" src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/output/panther-run.svg" alt="Panther Run — эмблема пантеры с digtai.tech превращает календарь публичных вкладов за год в эквалайзер. Высота столбцов зависит от числа вкладов за неделю."></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/refs/heads/output/panther-run-still.svg"><img width="100%" src="https://raw.githubusercontent.com/MuzzyExtre/MuzzyExtre/refs/heads/output/panther-run.svg" alt="Panther Run — пантера превращает календарь публичных вкладов за год в эквалайзер. Высота столбцов зависит от числа вкладов за неделю."></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/MuzzyExtre#start-of-content" title="Вернуться наверх"><picture><source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./assets/outro-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/outro-still.svg"><source media="(max-width: 900px)" srcset="./assets/outro-mobile.svg"><img width="100%" src="./assets/outro.svg" alt="Спасибо, что заглянули! Вернуться наверх"></picture></a>
+  <a href="https://github.com/MuzzyExtre#start-of-content" title="Вернуться наверх"><picture><source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./assets/digtai-outro-mobile-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/digtai-outro-still.svg"><source media="(max-width: 900px)" srcset="./assets/digtai-outro-mobile.svg"><img width="100%" src="./assets/digtai-outro.svg" alt="Спасибо, что заглянули! Вернуться наверх"></picture></a>
 </p>

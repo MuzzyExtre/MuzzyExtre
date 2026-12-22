@@ -2,7 +2,6 @@
 from datetime import date
 from math import ceil, sqrt, cos, sin, pi
 from random import Random
-from pathlib import Path
 
 FONT = {
     'P': '65644', 'I': '72227', 'N': '9db99', 'K': '55655',
@@ -24,11 +23,22 @@ def lettering():
     return pixels, x - 1
 
 
-def brand_mark():
-    """Embed the original digtai.tech favicon so GitHub needs no remote assets."""
-    icon = Path(__file__).resolve().parents[2] / "assets" / "digtai-mark.svg"
-    svg = icon.read_text(encoding="utf-8").strip()
-    return svg.replace('<svg ', '<svg x="-22" y="-20" width="44" height="40" ', 1)
+def cat():
+    # Four poses with the head fixed and the spine, feet and tail in motion.
+    frames = [
+        ('M41 24H30V20H21V15H9V18H3', 'M43 32L29 37 10 34M53 32L47 42H54M75 31L89 36 105 31M67 32L73 42H81'),
+        ('M41 23H30V18H18V10H8V12H3', 'M43 32L33 41H21M52 32L60 42H67M76 31L86 42H95M68 32L62 40H70'),
+        ('M41 24H25V16H15V8H5', 'M44 32L53 42H62M51 31L63 36 73 36M77 31L65 43H74M70 31L59 38H52'),
+        ('M41 23H26V20H14V13H4', 'M42 32L32 42H25M50 32L56 40H64M76 31L90 39H99M69 32L73 43H80'),
+    ]
+    parts = ['<g transform="translate(-90 -46)">']
+    for i, (tail, legs) in enumerate(frames):
+        parts.append(f'<g class="pose p{i}"><path d="{tail}" stroke="#aa94fc" stroke-width="5"/>'
+                     f'<path d="{legs}" stroke="#a594ff" stroke-width="7" stroke-linejoin="bevel"/></g>')
+    parts.append("""<path fill="url(#fur)" d="M36 21h6v-4h14v2h16v-4h6V6h4l5 5h6l6-6v15h5v6h-5v4H86v4H72v-3H57v4H40v-4h-4Z"/>
+<path fill="#29204f" d="M80 10l5 5h-5Zm16 1v5h-5ZM85 19h11v5h-8Z"/>
+<path fill="#ecffff" d="M89 20h6v3h-6Z"/><path fill="#29204f" d="M101 20h4v3h-4Z"/></g>""")
+    return ''.join(parts)
 
 
 def render(weeks, still=False):
@@ -44,19 +54,22 @@ def render(weeks, still=False):
     last = date.fromisoformat(weeks[-1]['contributionDays'][-1]['date'])
     title = f'Pink Panther · Вклады за год — {total} · {last:%d.%m.%Y}'
     css = ["""
-    .runner{transform:translateX(120px)}
+    .pose{fill:none;opacity:0}.p0{opacity:1}.runner{transform:translateX(120px)}
     .beam,.signature,.flash,.meter{opacity:0}
     @media (prefers-reduced-motion:no-preference){
     .burst{animation:explode 16s ease-out infinite}
     @keyframes explode{0%,68%{transform:scale(.06);opacity:0}69%{opacity:1}78%{transform:scale(1);opacity:0}100%{opacity:0}}
-    @keyframes run{0%{transform:translateX(-44px)}68%,100%{transform:translateX(ENDpx)}}
+    @keyframes run{0%{transform:translateX(-22px)}68%,100%{transform:translateX(ENDpx)}}
+    @keyframes pose{0%,24.99%{opacity:1}25%,100%{opacity:0}}
     @keyframes title{0%,67%{opacity:0}73%,89%{opacity:1}97%,100%{opacity:0}}
     @keyframes beat{to{transform:scaleY(.62)}}
     @keyframes jump{to{transform:translateY(-3px)}}
     @keyframes scan{0%,56%{opacity:1}64%,100%{opacity:0}}
     @keyframes blink{to{opacity:.24}}
     .runner{animation:run 16s linear infinite}
-    .badge{animation:jump .85s ease-in-out infinite alternate}
+    .pose{animation:pose .44s steps(1) infinite}
+    .p1{animation-delay:-.33s}.p2{animation-delay:-.22s}.p3{animation-delay:-.11s}
+    .cat{animation:jump .22s ease-in-out infinite alternate}
     .beam{animation:scan 16s linear infinite}
     .signature{animation:title 16s ease infinite}
     .star{animation:blink 1.8s ease-in-out infinite alternate}
@@ -69,7 +82,7 @@ def render(weeks, still=False):
         sky.append(f'<path class="star" style="animation-delay:-{x%17/10}s" fill="#abeaff" d="M{x} {y-6}l1 5 5 1-5 1-1 5-1-5-5-1 5-1Z"/>')
     for i, count in enumerate(counts):
         x = 48 + i * 18
-        hit = (x + 51) * 68 / (width + 168)
+        hit = (x + 29) * 68 / (width + 146)
         h = ceil(7 * sqrt(count / peak))
         css.append(f'@keyframes c{i}{{0%,{max(.01,hit-1):.2f}%,99%,100%{{opacity:1}}{hit:.2f}%,64%{{opacity:.24}}70%,92%{{opacity:0}}}}'
                    f'@keyframes m{i}{{0%,{max(.01,hit-.7):.2f}%,70%,100%{{opacity:0}}{hit+.5:.2f}%,65%{{opacity:1}}}}'
@@ -108,9 +121,9 @@ def render(weeks, still=False):
         sparks.append('</g></g>')
     trail = []
     for k in range(32):
-        x = -33 - k*5
+        x = -76 - k*5
         h = (1-k/33)*rng.uniform(4,22)
-        trail.append(f'<path d="M{x} {-27-h:.1f}v{2*h:.1f}" stroke="#e18cfe" stroke-width="3" opacity="{.84-k/40:.2f}"/>')
+        trail.append(f'<path d="M{x} {-16-h:.1f}v{2*h:.1f}" stroke="#b09bff" stroke-width="3" opacity="{.84-k/40:.2f}"/>')
     css.append('}')
     style = ''.join(css).split('@media')[0] if still else ''.join(css)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="302" viewBox="0 0 {width} 302" role="img" aria-labelledby="title">
@@ -120,12 +133,6 @@ def render(weeks, still=False):
 <linearGradient id="light" x2="0" y2="1"><stop stop-color="#b7fbff"/><stop offset="1" stop-color="#987fff" stop-opacity=".12"/></linearGradient>
 <radialGradient id="sky" cx=".7" cy=".35" r=".72"><stop stop-color="#422879"/><stop offset=".48" stop-color="#1b1840"/><stop offset="1" stop-color="#0b0c1a"/></radialGradient>
 <clipPath id="frame"><rect width="{width}" height="302" rx="22"/></clipPath>
-<radialGradient id="halo"><stop offset=".55" stop-color="#ff469a" stop-opacity=".64"/><stop offset="1" stop-color="#ff469a" stop-opacity="0"/></radialGradient>
-<g id="mark">
-<circle r="42" fill="url(#halo)"/>
-<circle r="27" fill="#0b0c1a" stroke="url(#fur)" stroke-width="1.8"/>
-{brand_mark()}
-</g>
 <style>{style}</style></defs>
 <g clip-path="url(#frame)">
 <rect width="{width}" height="302" fill="url(#sky)"/>
@@ -142,8 +149,8 @@ def render(weeks, still=False):
 </g>
 {''.join(grid)}
 {''.join(sparks)}
-<g class="signature" fill="url(#fur)">{''.join(letters)}<use x="{width/2}" y="73" href="#mark"/></g>
+<g class="signature" fill="url(#fur)">{''.join(letters)}</g>
 <g transform="translate(0 104)"><g class="runner">
 <g class="beam">{''.join(trail)}
 <path d="M0 1V139" stroke="#a5faff" stroke-width="2"/><circle r="4" fill="#eaffff"/></g>
-<g transform="translate(0 -27)"><use class="badge" href="#mark"/></g></g></g></g></svg>"""
+<g class="cat">{cat()}</g></g></g></g></svg>"""
