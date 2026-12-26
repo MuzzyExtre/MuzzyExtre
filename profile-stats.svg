@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="274" viewBox="-5 -5 510 336" font-family="Arial, Helvetica, sans-serif">
+<title>GitHub · Публичные репозитории — 9 · Звёзды — 4 · Вклады с 21.12.2025 по 26.12.2026 — 130</title>
+<defs>
+<radialGradient id="bg" cy=".1" cx=".8" r=".9"><stop stop-color="#30255c"/><stop offset="1" stop-color="#0b0c1a"/></radialGradient>
+<linearGradient id="meter" x1="0" x2="0" y1="1" y2="0"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#83e5ff"/></linearGradient>
+</defs>
+<rect width="500" height="326" rx="22" fill="url(#bg)"/>
+<text x="25" y="34" fill="#83e5ff" font-family="monospace" font-size="15" font-weight="600" letter-spacing="1.7">01   /   GITHUB</text>
+<path d="M422 27h10l5 -9 8 19 8 -24 7 14h15" stroke="#b8a2ff" stroke-width="2.5" stroke-linejoin="round" fill="none"/>
+<text x="26" y="98" font-weight="700" font-size="47" fill="#f6f7ff">9</text>
+<text x="26" y="126" font-size="18" fill="#d0d5ed">Репозитории</text>
+<text x="219" y="98" font-weight="700" font-size="47" fill="#b8a2ff">4</text>
+<text x="219" y="126" font-size="18" fill="#d0d5ed">Звёзды</text>
+<text x="355" y="98" font-weight="700" font-size="47" fill="#83e5ff">130</text>
+<text x="355" y="126" font-size="18" fill="#d0d5ed">Вклады за год</text>
+<path d="M25 159h450" stroke="#353459" stroke-dasharray="4 5"/>
+<path d="M25 190h450" stroke="#353459" stroke-dasharray="4 5"/>
+<path d="M25 221h450" stroke="#353459" stroke-dasharray="4 5"/>
+<path d="M25 252h450" stroke="#353459" stroke-dasharray="4 5"/>
+<rect x="26.00" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="34.49" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="42.98" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="51.47" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="59.96" y="248.17" width="6.49" height="7.83" rx="2" fill="url(#meter)"/>
+<rect x="68.45" y="235.11" width="6.49" height="20.89" rx="2" fill="url(#meter)"/>
+<rect x="76.94" y="242.94" width="6.49" height="13.06" rx="2" fill="url(#meter)"/>
+<rect x="85.43" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="93.92" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="102.42" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="110.91" y="242.94" width="6.49" height="13.06" rx="2" fill="url(#meter)"/>
+<rect x="119.40" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="127.89" y="222.06" width="6.49" height="33.94" rx="2" fill="url(#meter)"/>
+<rect x="136.38" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="144.87" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="153.36" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="161.85" y="240.33" width="6.49" height="15.67" rx="2" fill="url(#meter)"/>
+<rect x="170.34" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="178.83" y="252.00" width="6.49" height="4.00" rx="2" fill="url(#meter)"/>
+<rect x="187.32" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="195.81" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="204.30" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="212.79" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="221.28" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="229.77" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="238.26" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="246.75" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="255.25" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="263.74" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="272.23" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="280.72" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="289.21" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="297.70" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="306.19" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="314.68" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="323.17" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="331.66" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="340.15" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="348.64" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="357.13" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="365.62" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="374.11" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="382.60" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="391.09" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="399.58" y="214.22" width="6.49" height="41.78" rx="2" fill="url(#meter)"/>
+<rect x="408.08" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="416.57" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="425.06" y="240.33" width="6.49" height="15.67" rx="2" fill="url(#meter)"/>
+<rect x="433.55" y="252.00" width="6.49" height="4.00" rx="2" fill="#3c3960"/>
+<rect x="442.04" y="162.00" width="6.49" height="94.00" rx="2" fill="url(#meter)"/>
+<rect x="450.53" y="229.89" width="6.49" height="26.11" rx="2" fill="url(#meter)"/>
+<rect x="459.02" y="250.78" width="6.49" height="5.22" rx="2" fill="url(#meter)"/>
+<rect x="467.51" y="206.39" width="6.49" height="49.61" rx="2" fill="url(#meter)"/>
+<text x="25" y="296" fill="#d0d5ed" font-size="17">По неделям</text>
+<text x="474" y="296" text-anchor="end" fill="#b8a2ff" font-family="monospace" font-size="16">21.12.2025 — 26.12.2026</text>
+</svg>
